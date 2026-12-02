@@ -8,8 +8,8 @@ const pizzas = [
     subtitle: "A classic made extraordinary.",
     description: "Loaded with delicious pepperoni, rich mozzarella cheese and our signature tomato sauce.",
     price: "₹399",
-    image: "/pizza1.png",
-    toppingImage: "/pepperoni.png",
+    image: `${import.meta.env.BASE_URL}pizza1.png`,
+    toppingImage: `${import.meta.env.BASE_URL}pepperoni.png`,
     bg: "#40151c",
     nav: "#280b11",
     accent: "#f4a261",
@@ -19,8 +19,8 @@ const pizzas = [
     subtitle: "Freshness in every bite.",
     description: "A delicious combination of fresh mushrooms, creamy cheese and aromatic herbs.",
     price: "₹349",
-    image: "/pizza2.png",
-    toppingImage: "/mushroom.png",
+    image: `${import.meta.env.BASE_URL}pizza2.png`,
+    toppingImage: `${import.meta.env.BASE_URL}mushroom.png`,
     bg: "#31513a",
     nav: "#1b3828",
     accent: "#d8e6ad",
@@ -30,8 +30,8 @@ const pizzas = [
     subtitle: "A little spice. A lot of flavour.",
     description: "A colourful mix of vegetables, jalapenos, cheese and Mexican spices.",
     price: "₹379",
-    image: "/pizza3.png",
-    toppingImage: "/mexican.png",
+    image: `${import.meta.env.BASE_URL}pizza3.png`,
+    toppingImage: `${import.meta.env.BASE_URL}mexican.png`,
     bg: "#70452b",
     nav: "#432718",
     accent: "#ffe1a6",
@@ -41,8 +41,8 @@ const pizzas = [
     subtitle: "Made for chicken lovers.",
     description: "Juicy chicken toppings, melted cheese and a flavourful special sauce.",
     price: "₹449",
-    image: "/pizza4.png",
-    toppingImage: "/chicken.png",
+    image: `${import.meta.env.BASE_URL}pizza4.png`,
+    toppingImage: `${import.meta.env.BASE_URL}chicken.png`,
     bg: "#76351e",
     nav: "#492013",
     accent: "#ffd09a",
@@ -52,8 +52,8 @@ const pizzas = [
     subtitle: "The perfect desi twist.",
     description: "Soft paneer cubes, fresh vegetables and creamy mozzarella on a crispy base.",
     price: "₹369",
-    image: "/pizza5.png",
-    toppingImage: "/panner.png",
+    image: `${import.meta.env.BASE_URL}pizza5.png`,
+    toppingImage: `${import.meta.env.BASE_URL}panner.png`,
     bg: "#a65b16",
     nav: "#70370f",
     accent: "#ffe0a3",
@@ -63,8 +63,8 @@ const pizzas = [
     subtitle: "Extra cheese. Extra happiness.",
     description: "A rich and creamy cheese-loaded pizza for every cheese lover.",
     price: "₹329",
-    image: "/pizza6.png",
-    toppingImage: "/chees.png",
+    image: `${import.meta.env.BASE_URL}pizza6.png`,
+    toppingImage: `${import.meta.env.BASE_URL}chees.png`,
     bg: "#a76b32",
     nav: "#70421f",
     accent: "#ffe0a3",
@@ -298,7 +298,10 @@ function App() {
       {/* ABOUT */}
       <section className="about-section" id="about">
         <div className="about-image">
-          <img src="/pizza1.png" alt="Freshly baked pizza" />
+          <img
+            src={`${import.meta.env.BASE_URL}pizza1.png`}
+            alt="Freshly baked pizza"
+          />
 
           <div className="about-stamp">
             <span>MADE</span>
